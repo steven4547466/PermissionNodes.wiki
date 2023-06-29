@@ -1,0 +1,4 @@
+- You can give a role all permissions by giving it the `*` permission node
+- You can give a role permissions for the node and all following nodes by ending the node with `.*`
+    - For example: `base.commands.admin.ban.*` will give access to the ban command and all types of banning, short term, up to a day, and long term. This is the same as adding `base.commands.admin.ban`, `base.commands.admin.ban.shortterm`, `base.commands.admin.ban.day`, and `base.commands.admin.ban.longterm`
+- Role colors can only use colors specified on the colors page
