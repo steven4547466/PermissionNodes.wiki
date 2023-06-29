@@ -1,1 +1,163 @@
 PermissionNodes adds built in nodes for existing commands. Here's a list of every permission node and what command it gives access to.
+
+# Client console
+- `base.commands.general.help` - `.help`
+
+# RA Console
+- `base.admin.chat` - `ADMIN_CHAT`
+- `base.admin.playersensitivedata` - `REQUEST IP/REQUEST AUTH`
+- `base.moderation.gameplaydata` - `REQUEST`
+- `base.commands.admin.ban` - `ban`
+- `base.commands.admin.ban.day` - `BANUPTODAY`
+- `base.commands.admin.ban.shortterm` - `BANSHORTTERM`
+- `base.commands.admin.ban.longterm` - `BANLONGTERM`
+- `base.commands.admin.ban.offline` - `offlineban`
+- `base.commands.admin.config` - `config`
+- `base.commands.admin.config.path` - `config path`
+- `base.commands.admin.config.reload` - `config reload`
+- `base.commands.admin.config.reload.all` - `reloadconfig`
+- `base.commands.admin.config.set` - `setconfig`
+- `base.commands.admin.config.value` - `config value`
+- `base.commands.admin.externallookup` - `externallookup`
+- `base.commands.admin.restart.nextround` - `restartnextround`
+- `base.commands.admin.restart.soft` - `softrestart`
+- `base.commands.admin.stop.nextround` - `stopnextround`
+- `base.commands.admin.toys.destroy` - `destroytoy`
+- `base.commands.admin.toys.spawn` - `spawntoy`
+- `base.commands.admin.unban` - `unban`
+- `base.commands.cassie.announce` - `cassie`
+- `base.commands.cassie.announce.silent` - `cassie_silent`
+- `base.commands.cassie.clear` - `clearcassie`
+- `base.commands.cassie.words` - `cassiewords`
+- `base.commands.cheats.bypass` - `bypass`
+- `base.commands.cheats.god` - `god`
+- `base.commands.cheats.heal` - `heal`
+- `base.commands.cheats.health` - `hp`
+- `base.commands.contact` - `contact`
+- `base.commands.developer.buildinfo` - `buildinfo`
+- `base.commands.developer.commands.refresh` - `refreshcommands`
+- `base.commands.developer.debug.gun` - `gundebug`
+- `base.commands.developer.debug.pocketdimension` - `pddebug`
+- `base.commands.developer.debug.rooms.list` - `ridlist`
+- `base.commands.developer.debug.stripdown` - `stripdown`
+- `base.commands.developer.debug.stripdown.component` - `stripdown component`
+- `base.commands.developer.debug.stripdown.object` - `stripdown object`
+- `base.commands.developer.debug.stripdown.print` - `stripdown print`
+- `base.commands.developer.debug.stripdown.value` - `stripdown value`
+- `base.commands.developer.remoteconsole` - `remoteconsole`
+- `base.commands.developer.uptime` - `uptime`
+- `base.commands.developer.version` - `version`
+- `base.commands.facility.decontamination` - `decontamination`
+- `base.commands.facility.decontamination.disable` - `decontamination disable`
+- `base.commands.facility.decontamination.enable` - `decontamination enable`
+- `base.commands.facility.decontamination.force` - `decontamination force`
+- `base.commands.facility.decontamination.status` - `decontamination status`
+- `base.commands.facility.doors.close` - `close`
+- `base.commands.facility.doors.destroy` - `destroy`
+- `base.commands.facility.doors.list` - `doorslist`
+- `base.commands.facility.doors.lock` - `lock`
+- `base.commands.facility.doors.open` - `open`
+- `base.commands.facility.doors.teleport` - `doortp`
+- `base.commands.facility.doors.unlock` - `unlock`
+- `base.commands.facility.elevators` - `elevator`
+- `base.commands.facility.elevators.list` - `elevator list`
+- `base.commands.facility.elevators.lock` - `elevator lock`
+- `base.commands.facility.elevators.send` - `elevator send`
+- `base.commands.facility.elevators.unlock` - `elevator unlock`
+- `base.commands.facility.lockdown` - `lockdown`
+- `base.commands.facility.overcharge` - `overcharge`
+- `base.commands.fun.pocketdimension` - `pocketdimension`
+- `base.commands.fun.rooms.changecolor` - `changecolor`
+- `base.commands.general.help` - `help`
+- `base.commands.general.ping` - `ping`
+- `base.commands.general.wiki` - `wiki`
+- `base.commands.hello` - `hello`
+- `base.commands.items.clear` - `strip`
+- `base.commands.items.give` - `give`
+- `base.commands.items.give.candy` - `addcandy`
+- `base.commands.items.give.loadout` - `giveloadout`
+- `base.commands.items.remove` - `removeitem`
+- `base.commands.message.broadcast` - `broadcast`
+- `base.commands.message.broadcast.clear` - `clearbroadcasts`
+- `base.commands.message.broadcast.player` - `playerbroadcast`
+- `base.commands.moderation.cleanup` - `cleanup`
+- `base.commands.moderation.cleanup.corpses` - `cleanup corpses`
+- `base.commands.moderation.cleanup.items` - `cleanup items`
+- `base.commands.moderation.events` - `SERVER_EVENT`
+- `base.commands.moderation.events.respawn.effects.chaos` - `SERVER_EVENT PLAY_EFFECT_CI`
+- `base.commands.moderation.events.respawn.effects.mtf` - `SERVER_EVENT PLAY_EFFECT_MTF`
+- `base.commands.moderation.events.respawn.force.chaos` - `SERVER_EVENT FORCE_CI`
+- `base.commands.moderation.events.respawn.force.mtf` - `SERVER_EVENT FORCE_MTF`
+- `base.commands.moderation.events.respawn.spawn.chaos` - `SERVER_EVENT RESPAWN_CI`
+- `base.commands.moderation.events.respawn.spawn.mtf` - `SERVER_EVENT RESPAWN_MTF`
+- `base.commands.moderation.events.respawn.tokens` - `tickets`
+- `base.commands.moderation.events.respawn.tokens.grant` - `tickets grant`
+- `base.commands.moderation.events.respawn.tokens.info` - `tickets info`
+- `base.commands.moderation.events.respawn.tokens.reset` - `SERVER_EVENT TOKEN_RESET`
+- `base.commands.moderation.events.terminate.unconnected` - `SERVER_EVENT TERMINATE_UNCONN`
+- `base.commands.moderation.events.warhead` - `warhead`
+- `base.commands.moderation.events.warhead.cancel` - `SERVER_EVENT DETONATION_CANCEL`
+- `base.commands.moderation.events.warhead.cancel` - `warhead cancel`
+- `base.commands.moderation.events.warhead.detonate` - `SERVER_EVENT DETONATION_INSTANT`
+- `base.commands.moderation.events.warhead.detonate` - `warhead instant`
+- `base.commands.moderation.events.warhead.disable` - `warhead disable`
+- `base.commands.moderation.events.warhead.enable` - `warhead enable`
+- `base.commands.moderation.events.warhead.lock` - `warhead lock`
+- `base.commands.moderation.events.warhead.settime` - `warhead settime`
+- `base.commands.moderation.events.warhead.start` - `SERVER_EVENT DETONATION_START`
+- `base.commands.moderation.events.warhead.start` - `warhead detonate`
+- `base.commands.moderation.events.warhead.status` - `warhead status`
+- `base.commands.moderation.items.forceattachments` - `forceattachments`
+- `base.commands.moderation.lobby.lock` - `lobbylock`
+- `base.commands.moderation.logging.ff` - `friendlyfiredetector`
+- `base.commands.moderation.noclip` - `noclip`
+- `base.commands.moderation.overwatch` - `overwatch`
+- `base.commands.moderation.player.disarm` - `disarm`
+- `base.commands.moderation.player.disarm.release` - `release`
+- `base.commands.moderation.player.effects.add` - `effect`
+- `base.commands.moderation.player.effects.clear` - `cleareffects`
+- `base.commands.moderation.player.intercom` - `icom`
+- `base.commands.moderation.player.intercom.mute` - `imute`
+- `base.commands.moderation.player.intercom.reset` - `intercom-reset`
+- `base.commands.moderation.player.intercom.text` - `intercomtext`
+- `base.commands.moderation.player.intercom.timeout` - `intercom-timeout`
+- `base.commands.moderation.player.intercom.unmute` - `iunmute`
+- `base.commands.moderation.player.inventory` - `playerinventory`
+- `base.commands.moderation.player.kill` - `kill`
+- `base.commands.moderation.player.mute` - `mute`
+- `base.commands.moderation.player.name` - `name`
+- `base.commands.moderation.player.tp.bring` - `bring`
+- `base.commands.moderation.player.tp.goto` - `goto`
+- `base.commands.moderation.player.unmute` - `unmute`
+- `base.commands.moderation.roles.force` - `forcerole`
+- `base.commands.moderation.rooms.tp` - `roomtp`
+- `base.commands.moderation.round.lock` - `roundlock`
+- `base.commands.moderation.round.restart` - `roundrestart`
+- `base.commands.moderation.round.restart` - `SERVER_EVENT ROUND_RESTART`
+- `base.commands.moderation.round.start` - `forcestart`
+- `base.commands.moderation.round.time` - `roundtime`
+- `base.commands.moderation.stare` - `stare`
+- `base.commands.permissions.list` - `perm`
+- `base.commands.permissions.management` - `permissionsmanagement`
+- `base.commands.permissions.management.groups` - `permissionsmanagement group`
+- `base.commands.permissions.management.groups.color.set` - `permissionsmanagement group setcolor`
+- `base.commands.permissions.management.groups.cover.disable` - `permissionsmanagement group disablecover`
+- `base.commands.permissions.management.groups.cover.enable` - `permissionsmanagement group enablecover`
+- `base.commands.permissions.management.groups.info` - `permissionsmanagement group info`
+- `base.commands.permissions.management.groups.list` - `permissionsmanagement groups`
+- `base.commands.permissions.management.groups.permissions.grant` - `permissionsmanagement group grant`
+- `base.commands.permissions.management.groups.permissions.revoke` - `permissionsmanagement group revoke`
+- `base.commands.permissions.management.groups.set` - `permissionsmanagement setgroup`
+- `base.commands.permissions.management.groups.set.temporary` - `setgroup`
+- `base.commands.permissions.management.groups.tag.set` - `permissionsmanagement group settag`
+- `base.commands.permissions.management.reload` - `permissionsmanagement reload`
+- `base.commands.permissions.management.users.list` - `permissionsmanagement users`
+- `base.commands.player.moderation.custominfo` - `custominfo`
+- `base.commands.player.moderation.setname` - `setname`
+- `base.commands.scp069.state` - `096state`
+- `base.commands.scp079.experience.add` - `addexperience`
+- `base.commands.scp079.experience.set` - `setexperience`
+- `base.commands.scp079.level.set` - `setlevel`
+- `base.commands.tag.hide` - `hidetag`
+- `base.commands.tag.show.global` - `globaltag`
+- `base.commands.tag.show.local` - `showtag`
