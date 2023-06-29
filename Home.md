@@ -1,0 +1,1 @@
+PermissionNodes is a plugin for SCP: Secret Laboratory that obsoletes most of config_remoteadmin. It expands on permissions and allows developers to create commands and other systems that require these permissions.
