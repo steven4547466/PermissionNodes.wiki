@@ -1,0 +1,1 @@
+PermissionNodes adds built in nodes for existing commands. Here's a list of every permission node and what command it gives access to.
